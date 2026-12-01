@@ -187,6 +187,14 @@
                 ambient.playing = false;
             }
 
+            // The intro screen is removed once the visitor enters, so every element
+            // render() touches has to be optional: a missing node must never stop
+            // the rest of the language / theme / music update.
+            function setText(id, value) {
+                var el = document.getElementById(id);
+                if (el) el.textContent = value;
+            }
+
             function render() {
                 var t = text[lang];
                 root.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -196,30 +204,35 @@
                 document.documentElement.lang = lang;
                 document.title = t.name;
 
-                document.getElementById('introHi').textContent = t.welcome;
-                document.getElementById('introName').textContent = t.name;
-                document.getElementById('enterBtn').textContent = t.enter;
-                document.getElementById('introLangBtn').textContent = t.toggle;
-                document.getElementById('langBtn').textContent = t.toggle;
-                document.getElementById('hello').textContent = t.hello;
-                document.getElementById('name').textContent = t.name;
-                document.getElementById('find').textContent = t.find;
+                setText('introHi', t.welcome);
+                setText('introName', t.name);
+                setText('enterBtn', t.enter);
+                setText('introLangBtn', t.toggle);
+                setText('langBtn', t.toggle);
+                setText('hello', t.hello);
+                setText('name', t.name);
+                setText('find', t.find);
 
                 var themeBtn = document.getElementById('themeBtn');
-                themeBtn.innerHTML = theme === 'night' ? icons.sun : icons.moon;
-                themeBtn.setAttribute('aria-pressed', theme === 'day' ? 'true' : 'false');
-                var themeLabel = theme === 'night' ? t.day : t.night;
-                themeBtn.setAttribute('aria-label', themeLabel);
-                themeBtn.title = themeLabel;
+                if (themeBtn) {
+                    themeBtn.innerHTML = theme === 'night' ? icons.sun : icons.moon;
+                    themeBtn.setAttribute('aria-pressed', theme === 'day' ? 'true' : 'false');
+                    var themeLabel = theme === 'night' ? t.day : t.night;
+                    themeBtn.setAttribute('aria-label', themeLabel);
+                    themeBtn.title = themeLabel;
+                }
 
                 var musicBtn = document.getElementById('musicBtn');
-                musicBtn.innerHTML = ambient.playing ? icons.pause : icons.play;
-                musicBtn.setAttribute('aria-pressed', ambient.playing ? 'true' : 'false');
-                var musicLabel = ambient.playing ? t.pause : t.play;
-                musicBtn.setAttribute('aria-label', musicLabel);
-                musicBtn.title = musicLabel;
+                if (musicBtn) {
+                    musicBtn.innerHTML = ambient.playing ? icons.pause : icons.play;
+                    musicBtn.setAttribute('aria-pressed', ambient.playing ? 'true' : 'false');
+                    var musicLabel = ambient.playing ? t.pause : t.play;
+                    musicBtn.setAttribute('aria-label', musicLabel);
+                    musicBtn.title = musicLabel;
+                }
 
                 var ul = document.getElementById('links');
+                if (!ul) return;
                 ul.innerHTML = '';
                 links.forEach(function (l, i) {
                     var li = document.createElement('li');
