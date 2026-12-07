@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إعدادات الراوتر — Zyxel VMG3625-T50B</title>
+<meta name="description" content="صفحة مختصرة للتحكم في راوتر Zyxel VMG3625-T50B: بلوك جهاز من النت، قفل شبكة 5GHz، وتحديد سرعة النت.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0f14; --card:#141b23; --card2:#1a232e; --line:#24303d;
+    --text:#eaf1f7; --dim:#9db0c2; --accent:#2ee6a8; --accent2:#1fb98a;
+    --warn:#ffb84d; --danger:#ff6b6b;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background:radial-gradient(900px 500px at 80% -10%, #123024 0%, transparent 60%),
+               radial-gradient(700px 400px at 10% 0%, #0f2436 0%, transparent 55%),
+               var(--bg);
+    color:var(--text);
+    font-family:'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    font-size:17px; line-height:1.85;
+    padding:22px 16px 40px;
+    min-height:100vh;
+  }
+  .wrap{max-width:560px; margin:0 auto}
+  .kicker{
+    display:inline-block; font-size:13px; letter-spacing:.4px; color:var(--accent);
+    background:rgba(46,230,168,.1); border:1px solid rgba(46,230,168,.25);
+    padding:4px 12px; border-radius:999px; margin-bottom:12px; font-weight:600;
+  }
+  h1{font-size:27px; line-height:1.35; margin:0 0 8px; font-weight:800}
+  .sub{color:var(--dim); margin:0 0 20px; font-size:16px}
+
+  .cta{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    background:linear-gradient(180deg, var(--accent) 0%, var(--accent2) 100%);
+    color:#04241a; text-decoration:none; font-weight:800; font-size:19px;
+    padding:19px 18px; border-radius:18px; min-height:64px;
+    box-shadow:0 10px 26px rgba(46,230,168,.22);
+  }
+  .cta:active{transform:scale(.985)}
+  .cta svg{width:22px; height:22px; flex:0 0 auto}
+  .cta-note{text-align:center; color:var(--dim); font-size:14px; margin:10px 0 22px}
+  .cta-note b{color:var(--text)}
+
+  .note{
+    border-radius:16px; padding:14px 16px; font-size:15px; margin:0 0 22px;
+    background:rgba(255,184,77,.08); border:1px solid rgba(255,184,77,.28); color:#ffd79a;
+  }
+  .note b{color:#ffe6b8}
+
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:20px;
+    padding:20px 18px; margin-bottom:16px;
+  }
+  .card-head{display:flex; align-items:center; gap:12px; margin-bottom:6px}
+  .num{
+    flex:0 0 auto; width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+    background:rgba(46,230,168,.12); color:var(--accent); font-weight:800; font-size:18px;
+    border:1px solid rgba(46,230,168,.25);
+  }
+  .card h2{font-size:20px; margin:0; font-weight:800}
+  .card .why{color:var(--dim); font-size:14.5px; margin:0 0 14px}
+
+  ol.steps{list-style:none; margin:0; padding:0; counter-reset:s}
+  ol.steps li{
+    counter-increment:s; position:relative; padding:11px 44px 11px 12px;
+    border-radius:12px; margin-bottom:6px; background:var(--card2);
+    font-size:16px; border:1px solid #202b37;
+  }
+  ol.steps li::before{
+    content:counter(s); position:absolute; right:12px; top:11px;
+    width:23px; height:23px; border-radius:50%; display:grid; place-items:center;
+    background:rgba(46,230,168,.16); color:var(--accent); font-size:13px; font-weight:800;
+  }
+  .path{
+    display:inline-block; direction:ltr; unicode-bidi:embed;
+    background:#0d141b; border:1px solid #2a3745; border-radius:8px;
+    padding:1px 8px; font-family:ui-monospace, Menlo, Consolas, monospace;
+    font-size:14px; color:#bfe9ff; white-space:nowrap;
+  }
+  .tip{
+    margin-top:12px; font-size:14.5px; color:var(--dim);
+    border-right:3px solid var(--accent2); padding:2px 12px 2px 0;
+  }
+  .tip b{color:var(--text)}
+  .caution{
+    background:rgba(255,107,107,.07); border:1px solid rgba(255,107,107,.3);
+    border-radius:20px; padding:18px; margin-bottom:16px;
+  }
+  .caution h2{font-size:18px; margin:0 0 8px; color:#ffb3b3}
+  .caution p{margin:0 0 8px; font-size:15px; color:#f3d6d6}
+  .caution p:last-child{margin-bottom:0}
+  footer{
+    color:var(--dim); font-size:13px; text-align:center; margin-top:26px;
+    border-top:1px solid var(--line); padding-top:16px; line-height:1.9;
+  }
+  footer a{color:var(--accent); text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <span class="kicker">Zyxel VMG3625-T50B</span>
+  <h1>التحكم في الراوتر من موبايلك</h1>
+  <p class="sub">تمنع جهاز من النت، تقفل شبكة 5GHz، وتحدد سرعة النت — كل ده من صفحة الراوتر نفسه.</p>
+
+  <a class="cta" href="http://192.168.1.1" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    افتح إعدادات الراوتر
+  </a>
+  <p class="cta-note">العنوان <b>192.168.1.1</b> · اليوزر <b>admin</b> · الباسورد على ستيكر الراوتر</p>
+
+  <div class="note">
+    <b>قبل ما تبدأ:</b> الصفحة دي دليل واختصار، مش هي اللي بتنفّذ الأوامر. أي موقع على النت مستحيل يوصل لراوترك من برّه، لأن الراوتر شغال جوه شبكتك بس. يعني لازم تفتح صفحة الراوتر من موبايلك وهو متوصل بنفس الواي فاي، وتنفّذ الخطوات بنفسك.
+  </div>
+
+  <section class="card">
+    <div class="card-head"><span class="num">١</span><h2>تمنع جهاز من النت</h2></div>
+    <p class="why">أسرع طريقة: MAC Filter. تمنع الجهاز بالكامل من الدخول على الشبكة.</p>
+    <ol class="steps">
+      <li>من القايمة فوق: <span class="path">Security &gt; MAC Filter</span></li>
+      <li>خلي <b>MAC Address Filter</b> على <b>Enable</b></li>
+      <li>خلي <b>MAC Restrict Mode</b> على <b>Deny</b> — يعني امنع اللي في القايمة بس</li>
+      <li>من <b>Add New Rule</b> اختار الجهاز من القايمة، أو <b>Custom</b> واكتب الاسم والـ MAC، وبعدين <b>Add</b></li>
+      <li>علّم <b>Active</b> على الصف واضغط <b>Apply</b></li>
+    </ol>
+    <p class="tip"><b>الـ MAC</b> بتلاقيه في <span class="path">Status &gt; DHCP Table</span> جنب اسم الجهاز. ولو من الموبايل نفسه: إعدادات الواي فاي ← معلومات الشبكة.</p>
+    <p class="tip"><b>لو عايز تمنعه في أوقات معينة بس</b> (مثلاً بالليل): استخدم <span class="path">Security &gt; Parental Control</span> ← <b>Add new PCP</b> وحط الـ MAC والجدول الزمني.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="num">٢</span><h2>تقفل شبكة 5GHz</h2></div>
+    <p class="why">بيقفل الباند السريع ويسيب 2.4GHz شغال — مدى أطول وأقل مشاكل.</p>
+    <ol class="steps">
+      <li>روح <span class="path">Network Setting &gt; Wireless &gt; General</span></li>
+      <li>لو في خيار <b>Keep 2.4G and 5G same name</b> شغال، اقفله الأول عشان الباندين يبانوا منفصلين</li>
+      <li>من <b>Band</b> اختار <b>5GHz</b></li>
+      <li>اقفل سويتش <b>Wireless</b> بتاع الباند ده</li>
+      <li>اضغط <b>Apply</b></li>
+    </ol>
+    <p class="tip">بعدها الموبايل هيرجع على 2.4GHz لوحده. لو مش رضي، امسح الشبكة من الموبايل واعمل اتصال تاني.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="num">٣</span><h2>تحدد سرعة النت</h2></div>
+    <p class="why">عن طريق QoS Shaper — بتحدد أقصى سرعة للخط بالكيلوبت في الثانية.</p>
+    <ol class="steps">
+      <li>روح <span class="path">Network Setting &gt; QoS &gt; Shaper Setup</span></li>
+      <li>اضغط <b>Add New Shaper</b></li>
+      <li>خلي <b>Active</b> مفتوح</li>
+      <li><b>Interface</b>: اختار الواجهة اللي عليها النت (<span class="path">WAN</span> أو <span class="path">ppp0.1</span> أو <span class="path">VDSL</span>)</li>
+      <li><b>Rate Limit</b> بالكيلوبت: <b>1000</b> = 1 ميجا، <b>5000</b> = 5 ميجا</li>
+      <li>اضغط <b>OK</b> وبعدها <b>Apply</b></li>
+    </ol>
+    <p class="tip"><b>خد بالك:</b> الشيبَر ده بيحدد سرعة الخط كله (الرفع)، مش جهاز واحد لوحده. لو عايز تحدد سرعة جهاز معيّن بس، ده محتاج <span class="path">QoS &gt; Classification Setup</span> بقاعدة على الـ MAC — أعقد شوية، قولّي لو عايزها.</p>
+  </section>
+
+  <div class="caution">
+    <h2>حاجة مهمة عن البلوك</h2>
+    <p>الموبايلات الجديدة بتغيّر الـ MAC كل مرة لوحدها (اسمها <b>Private Wi-Fi Address</b> في الآيفون و<b>Random MAC</b> في أندرويد). يعني الجهاز اللي عملتله بلوك ممكن يدخل عادي بـ MAC جديد.</p>
+    <p>الحل: اقفل الخاصية دي من إعدادات الواي فاي في الموبايل ده الأول (آيفون: Wi-Fi ← علامة (i) ← Private Wi-Fi Address = Off، وأندرويد: Wi-Fi ← الشبكة ← Privacy ← Use device MAC)، وبعدها اعمل البلوك بالـ MAC الحقيقي.</p>
+  </div>
+
+  <footer>
+    الأسماء والخطوات من دليل Zyxel الرسمي لـ VMG3625-T50B (5.13–5.50 Ed4) — <a href="https://download.zyxel.com/VMG3625-T50B/user_guide/VMG3625-T50B_5.13-5.50%20Ed4.pdf" target="_blank" rel="noopener">الفصول 11 و20 و22</a>.<br>
+    لو الأسماء مختلفة شوية في نسخة راوترك، دوّر على نفس الكلمة — الترتيب هو هو.
+  </footer>
+
+</div>
+</body>
+</html>
