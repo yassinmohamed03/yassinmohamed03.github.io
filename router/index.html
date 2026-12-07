@@ -79,10 +79,11 @@
     background:rgba(46,230,168,.16); color:var(--accent); font-size:13px; font-weight:800;
   }
   .path{
-    display:inline-block; direction:ltr; unicode-bidi:embed;
+    display:inline-block; direction:ltr; unicode-bidi:isolate; text-align:left;
     background:#0d141b; border:1px solid #2a3745; border-radius:8px;
-    padding:1px 8px; font-family:ui-monospace, Menlo, Consolas, monospace;
-    font-size:14px; color:#bfe9ff; white-space:nowrap;
+    padding:2px 8px; margin:2px 0; font-family:ui-monospace, Menlo, Consolas, monospace;
+    font-size:13.5px; line-height:1.6; color:#bfe9ff;
+    max-width:100%; white-space:normal; overflow-wrap:anywhere; vertical-align:middle;
   }
   .tip{
     margin-top:12px; font-size:14.5px; color:var(--dim);
