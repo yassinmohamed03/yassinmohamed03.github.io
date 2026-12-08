@@ -40,6 +40,7 @@ header{position:fixed;top:0;left:0;right:0;height:64px;z-index:40;background:var
 .ni .tx{flex:1}
 main{max-width:1200px;margin:auto;padding:16px 16px 100px}
 .banner{display:flex;align-items:center;gap:12px;background:linear-gradient(120deg,#16327a,#2563eb);color:#fff;border-radius:16px;padding:26px 22px;margin-bottom:16px}
+.banner a{text-decoration:none;flex:none;width:40px;height:40px;border-radius:10px;background:#fff;color:var(--navy);display:grid;place-items:center}
 .banner button{width:40px;height:40px;border-radius:10px;background:#fff;color:var(--navy);display:grid;place-items:center}
 .banner svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .banner h1{font-size:22px;font-weight:700}
@@ -60,7 +61,7 @@ main{max-width:1200px;margin:auto;padding:16px 16px 100px}
 .pill{position:absolute;top:8px;right:8px;background:var(--green);color:#fff;font-size:11px;font-weight:600;padding:2px 10px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .ct{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
 .ct h3{font-size:14px;font-weight:700;min-height:21px}
-.go{margin-top:auto;width:100%;background:var(--navy);color:#fff;border-radius:8px;padding:10px 8px;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;gap:7px}
+.go{text-decoration:none;margin-top:auto;width:100%;background:var(--navy);color:#fff;border-radius:8px;padding:10px 8px;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;gap:7px}
 .go:hover{filter:brightness(1.2)}
 .go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
 .wa{position:fixed;left:20px;bottom:20px;width:48px;height:48px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:30}
@@ -86,7 +87,7 @@ main{max-width:1200px;margin:auto;padding:16px 16px 100px}
   </div>
 </div></header>
 <main>
-  <div class="banner"><button id="back" aria-label="رجوع"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button><h1>الصف الثاني الثانوي</h1></div>
+  <div class="banner"><a id="back" href="https://mrhanymagdy.com/" aria-label="رجوع"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a><h1>الصف الثاني الثانوي</h1></div>
   <div id="secs"></div>
 </main>
 <button class="wa" id="wa" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg></button>
@@ -96,10 +97,13 @@ main{max-width:1200px;margin:auto;padding:16px 16px 100px}
 <script>
 var D=window.IMGDATA||{};function im(p){return D[p.replace("img/","")]||p}
 /* Thumbnails live in img/. Swap any file there, or edit these paths. */
-var LECT=[];for(var i=1;i<=14;i++)LECT.push({t:i==10?'Lecture 10 (Exam First month)':'Lecture '+i,img:'img/lecture-'+i+'.jpg'});
+var BASE='https://mrhanymagdy.com/#/courses';
+/* Real course pages on the platform. Courses not in this map have no page for this account, so they open the platform course list. */
+var URLS={2:'1c47',3:'1c46',4:'1c43',6:'1c40',7:'1c3r',8:'1c3q',9:'1c3m',10:'1c3y'};
+var LECT=[];for(var i=1;i<=14;i++)LECT.push({t:i==10?'Lecture 10 (Exam First month)':'Lecture '+i,img:'img/lecture-'+i+'.jpg',url:URLS[i]?BASE+'/'+URLS[i]:BASE});
 var SECS=[
- {k:'term',t:'باكيدج الترم',open:false,items:[{t:'باقة الترم الاول',img:'img/pkg-term.jpg'}]},
- {k:'month',t:'باكيدج الشهر',open:false,items:[{t:'باقة الشهر الاول',img:'img/pkg-m1.jpg'},{t:'باقه الشهر التاني',img:'img/pkg-m2.jpg'},{t:'باقه الشهر التالت',img:'img/pkg-m3.jpg'},{t:'باقه الشهر الرابع',img:'img/pkg-m4.jpg'}]},
+ {k:'term',t:'باكيدج الترم',open:false,items:[{t:'باقة الترم الاول',img:'img/pkg-term.jpg',url:BASE}]},
+ {k:'month',t:'باكيدج الشهر',open:false,items:[{t:'باقة الشهر الاول',img:'img/pkg-m1.jpg',url:BASE},{t:'باقه الشهر التاني',img:'img/pkg-m2.jpg',url:BASE},{t:'باقه الشهر التالت',img:'img/pkg-m3.jpg',url:BASE},{t:'باقه الشهر الرابع',img:'img/pkg-m4.jpg',url:BASE}]},
  {k:'lect',t:'المحاضرات الفردية',open:true,items:LECT}];
 var NOTES=[
  {ic:'bell',t:'⚠️ تسجيل غياب',b:'تم تسجيل غياب الطالب Ahmed Samir Ali عن lecture 7 مع المدرس بتاريخ 02/03/2026.\n\nنرجو الحرص على الانتظام في الحضور ومتابعة محتوى الحصص باستمرار.',d:'3/2/26, 5:10 PM',un:true},
@@ -115,14 +119,13 @@ function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function render(){
  document.getElementById('secs').innerHTML=SECS.map(function(s,si){
   return '<section class="sec'+(s.open?' open':'')+'"><div class="sh"><h2>'+BM+s.t+'</h2><button class="tg" data-s="'+si+'"><span>'+(s.open?'إخفاء':'عرض الكورسات')+'</span>'+CH+'</button></div><div class="body"><div class="grid">'+
-  s.items.map(function(x){return '<div class="card"><div class="th"><img src="'+im(x.img)+'" alt="" loading="lazy"><span class="pill">✓ مشترك</span></div><div class="ct"><h3>'+x.t+'</h3><button class="go" data-t="'+x.t+'">'+GO+'<span>الدخول للكورس</span></button></div></div>'}).join('')+'</div></div></section>'}).join('');
+  s.items.map(function(x){return '<div class="card"><div class="th"><img src="'+im(x.img)+'" alt="" loading="lazy"><span class="pill">✓ مشترك</span></div><div class="ct"><h3>'+x.t+'</h3><a class="go" href="'+x.url+'" target="_blank" rel="noopener">'+GO+'<span>الدخول للكورس</span></a></div></div>'}).join('')+'</div></div></section>'}).join('');
  document.getElementById('nlist').innerHTML=NOTES.map(function(n){return '<div class="ni'+(n.un?' un':'')+'"><div class="ic"><svg viewBox="0 0 24 24">'+IC[n.ic]+'</svg></div><div class="tx"><h4>'+n.t+'</h4><p>'+esc(n.b)+'</p><time>'+n.d+'</time></div></div>'}).join('');
  var u=NOTES.filter(function(n){return n.un}).length;
  document.getElementById('bcount').style.display=u?'grid':'none';document.getElementById('bcount').textContent=u;document.getElementById('pcount').textContent=u;
 }
 document.addEventListener('click',function(e){
  var t=e.target.closest('.tg');if(t){var s=SECS[t.dataset.s];s.open=!s.open;render();return}
- var g=e.target.closest('.go');if(g){toast('نسخة تجريبية: فتح '+g.dataset.t);return}
  if(e.target.closest('#bell')){document.getElementById('panel').classList.toggle('open');return}
  if(e.target.closest('#readall')){NOTES.forEach(function(n){n.un=false});render();return}
  if(!e.target.closest('#panel'))document.getElementById('panel').classList.remove('open');
@@ -133,7 +136,6 @@ var saved=null;try{saved=localStorage.getItem('courses-theme')}catch(e){}
 setTheme(saved||'dark');
 document.getElementById('theme').onclick=function(){setTheme(document.documentElement.dataset.theme=='dark'?'light':'dark')};
 document.getElementById('exit').onclick=function(){toast('تم تسجيل الخروج (نسخة تجريبية)')};
-document.getElementById('back').onclick=function(){toast('رجوع (نسخة تجريبية)')};
 document.getElementById('wa').onclick=function(){toast('تواصل عبر واتساب (نسخة تجريبية)')};
 document.querySelector(".logo").src=im("img/logo.png");document.querySelector(".av").src=im("img/avatar.jpg");
 render();
