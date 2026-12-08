@@ -1,112 +1,141 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Courses | MR. HANY MAGDY</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Anton&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1428;--bar:#0f1a31;--panel:#131f38;--card:#1b2947;--line:#26365a;--text:#fff;--muted:#9fb0d0;--blue:#1f3a70;--blue-h:#27478a;--orange:#f39232;--green:#3cb893;--shadow:0 6px 18px rgba(0,0,0,.35)}
-[data-theme=light]{--bg:#eef2f9;--bar:#fff;--panel:#fff;--card:#fff;--line:#dbe3f1;--text:#13203b;--muted:#5d6f92;--blue:#1f3a70;--blue-h:#27478a;--shadow:0 4px 14px rgba(30,50,90,.12)}
+:root{--bg:#f1f4fa;--bar:#fff;--card:#fff;--line:#dde1ea;--text:#162033;--muted:#6b7a99;--navy:#1d3a73;--orange:#f39232;--green:#3cb893;--shadow:0 2px 10px rgba(30,50,90,.1);--hl:#fff3e6;--chip:#e9eefb}
+[data-theme=dark]{--bg:#0c1426;--bar:#162033;--card:#1b2947;--line:#27375a;--text:#fff;--muted:#9fb0d0;--shadow:0 4px 14px rgba(0,0,0,.35);--hl:#2a2f45;--chip:#243558}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;transition:background .25s,color .25s}
-button{font-family:inherit;cursor:pointer}
-header{position:sticky;top:0;z-index:20;background:var(--bar);border-bottom:1px solid var(--line);height:56px}
-.hd{direction:ltr;max-width:760px;margin:auto;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
-.brand{display:flex;align-items:center;gap:10px}
-.logo{width:36px;height:36px;border-radius:50%;border:2px solid var(--text);display:grid;place-items:center;font:700 13px 'Anton',sans-serif;letter-spacing:.5px;direction:ltr}
-.vd{width:1.5px;height:30px;background:var(--text);opacity:.8}
-.bl{direction:ltr;text-align:left;line-height:1.15}
-.bl b{display:block;font:700 13px 'Cairo';letter-spacing:.6px}
-.bl span{font:600 10px 'Cairo';letter-spacing:.9px}
-.tools{display:flex;align-items:center;gap:14px}
-.ib{background:none;border:0;color:var(--text);width:28px;height:28px;display:grid;place-items:center;position:relative}
-.ib svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ib.exit{color:#ff5a63}
-.badge{position:absolute;top:-3px;right:-4px;background:var(--orange);color:#fff;font:700 9px 'Cairo';min-width:15px;height:15px;border-radius:8px;display:grid;place-items:center;padding:0 3px}
-.av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#6b8cff,#8e5bd6);display:grid;place-items:center;font-weight:700;font-size:13px;color:#fff;border:2px solid var(--line)}
-main{max-width:760px;margin:auto;padding:14px 12px 90px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
-.ptitle{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin:2px 2px 12px}
-.ptitle i{color:#5d86ff;font-style:normal}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chips{border-bottom:1px solid var(--line);gap:18px;margin-bottom:12px;padding-bottom:0}
-.chip{flex:none;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);font-weight:700;font-size:13px;padding:6px 4px;transition:.2s}
-.chip.on{border-bottom-color:var(--orange);color:var(--text)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.card{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .2s}
-.card:hover{transform:translateY(-3px)}
-.th{position:relative;aspect-ratio:16/9;background:#222;overflow:hidden}
-.th svg{direction:ltr;display:block;width:100%;height:100%}
-.pill{position:absolute;top:6px;right:6px;background:var(--green);color:#fff;font:700 9.5px 'Cairo';padding:1px 8px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
-.mono{position:absolute;top:6px;left:6px;width:18px;height:18px;border-radius:50%;border:1.5px solid #fff;color:#fff;font:700 7px 'Anton';display:grid;place-items:center;background:rgba(0,0,0,.25)}
-.ct{padding:9px 10px 10px;display:flex;flex-direction:column;gap:9px;flex:1}
-.ct h3{font-size:12.5px;font-weight:700;direction:ltr;text-align:right;min-height:19px}
-.go{margin-top:auto;width:100%;border:0;background:var(--blue);color:#fff;border-radius:6px;padding:7px 6px;font-weight:700;font-size:11.5px;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s}
-.go:hover{background:var(--blue-h)}
-.go svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px 0}
-.wa{position:fixed;left:14px;bottom:16px;width:46px;height:46px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.4);z-index:30;border:0}
-.wa svg{width:26px;height:26px;fill:#fff}
-.toast{position:fixed;left:50%;bottom:78px;transform:translate(-50%,20px);background:#0e1730;color:#fff;border:1px solid var(--line);padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90vw;text-align:center}
+body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding-top:64px;transition:background .25s,color .25s}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+header{position:fixed;top:0;left:0;right:0;height:64px;z-index:40;background:var(--bar);border-bottom:1px solid var(--line)}
+.hd{direction:ltr;max-width:1200px;margin:auto;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 16px}
+.hd .logo{height:34px;width:auto;display:block}
+[data-theme=dark] .logo{filter:invert(1)}
+.tools{display:flex;align-items:center;gap:12px;position:relative}
+.ib{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;position:relative;color:var(--muted)}
+.ib:hover,.ib.on{background:var(--chip)}
+.ib svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.exit{color:#ef4a55}
+.badge{position:absolute;top:-2px;right:-2px;background:var(--orange);color:#fff;font:700 10px 'IBM Plex Sans Arabic';min-width:16px;height:16px;border-radius:8px;display:grid;place-items:center;padding:0 4px}
+.av{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.panel{position:absolute;top:50px;right:0;width:360px;max-width:calc(100vw - 24px);max-height:380px;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.2);direction:rtl;display:none;z-index:60}
+.panel.open{display:block}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.ph b{font-size:14px;display:flex;align-items:center;gap:8px}
+.ph b i{font-style:normal;background:#fde6cf;color:var(--orange);font-size:10px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center}
+.ph button{color:var(--orange);font-size:10.5px;font-weight:600}
+.ni{display:flex;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);position:relative}
+.ni.un{background:var(--hl)}
+.ni .ic{flex:none;width:34px;height:34px;border-radius:10px;background:#fde6cf;color:var(--orange);display:grid;place-items:center}
+.ni .ic svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ni h4{font-size:13px;font-weight:700;margin-bottom:3px}
+.ni p{font-size:11.5px;color:var(--muted);line-height:1.7;white-space:pre-line}
+.ni time{display:block;font-size:10px;color:var(--muted);opacity:.8;margin-top:5px;direction:ltr;text-align:right}
+.ni .dot{position:absolute;top:16px;left:auto;right:auto;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-inline-start:-2px}
+.ni .tx{flex:1}
+main{max-width:1200px;margin:auto;padding:16px 16px 100px}
+.banner{display:flex;align-items:center;gap:12px;background:linear-gradient(120deg,#16327a,#2563eb);color:#fff;border-radius:16px;padding:26px 22px;margin-bottom:16px}
+.banner button{width:40px;height:40px;border-radius:10px;background:#fff;color:var(--navy);display:grid;place-items:center}
+.banner svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.banner h1{font-size:22px;font-weight:700}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;box-shadow:var(--shadow)}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;gap:10px}
+.sh h2{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:700}
+.sh h2 svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.tg{display:flex;align-items:center;gap:6px;background:var(--chip);color:var(--text);font-size:12px;font-weight:600;padding:8px 14px;border-radius:10px}
+.sec.open .tg{background:var(--navy);color:#fff}
+.tg svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.4;transition:transform .2s}
+.sec.open .tg svg{transform:rotate(180deg)}
+.body{display:none;border-top:1px solid var(--line);padding:16px}
+.sec.open .body{display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.th{position:relative;aspect-ratio:16/9;background:#222}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.pill{position:absolute;top:8px;right:8px;background:var(--green);color:#fff;font-size:11px;font-weight:600;padding:2px 10px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.ct{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ct h3{font-size:14px;font-weight:700;min-height:21px}
+.go{margin-top:auto;width:100%;background:var(--navy);color:#fff;border-radius:8px;padding:10px 8px;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;gap:7px}
+.go:hover{filter:brightness(1.2)}
+.go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.wa{position:fixed;left:20px;bottom:20px;width:48px;height:48px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:30}
+.wa svg{width:28px;height:28px;fill:#fff}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:#0e1730;color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:80;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.ct h3{font-size:12px}}
-@media(max-width:340px){.grid{grid-template-columns:1fr}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+@media(max-width:420px){.hd .logo{height:28px}.tools{gap:4px}.ib{width:34px}.banner h1{font-size:18px}.ct{padding:9px 9px 11px}.ct h3{font-size:12.5px}.go{font-size:11.5px;padding:8px 4px}.sh{padding:14px}.sh h2{font-size:14px}.body{padding:10px}.grid{gap:10px}}
 </style>
 </head>
 <body>
 <header><div class="hd">
-  <div class="brand">
-    <div class="logo">HM</div><div class="vd"></div>
-    <div class="bl"><b>MR. HANY MAGDY</b><span>ENGLISH TEACHER</span></div>
-  </div>
+  <img class="logo" src="img/logo.png" alt="MR. HANY MAGDY ENGLISH TEACHER">
   <div class="tools">
-<button class="ib" id="bell" aria-label="الإشعارات"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="badge">10</span></button>
+    <button class="ib" id="bell" aria-label="الإشعارات"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="badge" id="bcount">1</span></button>
     <button class="ib" id="theme" aria-label="الوضع"><svg id="ticon" viewBox="0 0 24 24"></svg></button>
-    <div class="av">ي</div>
+    <img class="av" src="img/avatar.jpg" alt="">
     <button class="ib exit" id="exit" aria-label="خروج"><svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></button>
+    <div class="panel" id="panel">
+      <div class="ph"><b>إشعاراتي <i id="pcount">1</i></b><button id="readall">قراءة الجميع</button></div>
+      <div id="nlist"></div>
+    </div>
   </div>
 </div></header>
 <main>
-  <div class="panel">
-    <div class="ptitle"><i>★</i> المحاضرات المتاحة</div>
-    <div class="chips" id="chips"></div>
-    <div class="grid" id="grid"></div>
-  </div>
+  <div class="banner"><button id="back" aria-label="رجوع"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button><h1>الصف الثاني الثانوي</h1></div>
+  <div id="secs"></div>
 </main>
 <button class="wa" id="wa" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg></button>
 <div class="toast" id="toast"></div>
+<script src="img/imgdata-1.js"></script>
+<script src="img/imgdata-2.js"></script>
 <script>
-var PAL=[["#0e7c86","#14335e"],["#e0572b","#6b1f4f"],["#5b3df5","#15123a"],["#1fa36b","#0b3a45"],["#d4a017","#5a1d12"],["#2a7de1","#0a1b48"],["#c43c8a","#3a1259"],["#e8742c","#2b1448"]];
-function thumb(n,i){var p=PAL[i%PAL.length],id='g'+n;
-return '<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+p[0]+'"/><stop offset="1" stop-color="'+p[1]+'"/></linearGradient><radialGradient id="r'+n+'" cx=".75" cy=".3" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="320" height="180" fill="url(#'+id+')"/><rect width="320" height="180" fill="url(#r'+n+')"/><circle cx="270" cy="150" r="70" fill="#fff" fill-opacity=".07"/><circle cx="40" cy="20" r="46" fill="#000" fill-opacity=".12"/><text x="160" y="84" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" letter-spacing="3" fill="#fff" fill-opacity=".92">LECTURE</text><text x="160" y="150" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="74" fill="#fff" stroke="#000" stroke-opacity=".25" stroke-width="2">'+n+'</text><text x="300" y="168" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="17" fill="#fff" fill-opacity=".85">SEC 2</text></svg>';}
-/* To use real lecture images, put URLs here, e.g. IMAGES[3]='img/lecture3.jpg' */
-var IMAGES={};
-var L=[];for(var i=1;i<=14;i++)L.push({n:i,t:i==10?'Lecture 10 (Exam First month)':'Lecture '+i,tag:i==10?'exam':(i>=11?'rev':'lec'),isNew:i>=13});
-var CH=[['all','الكل'],['lec','المحاضرات'],['rev','المراجعة'],['exam','الامتحانات']],cur='all';
-var GO='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>';
+var D=window.IMGDATA||{};function im(p){return D[p.replace("img/","")]||p}
+/* Thumbnails live in img/. Swap any file there, or edit these paths. */
+var LECT=[];for(var i=1;i<=14;i++)LECT.push({t:i==10?'Lecture 10 (Exam First month)':'Lecture '+i,img:'img/lecture-'+i+'.jpg'});
+var SECS=[
+ {k:'term',t:'باكيدج الترم',open:false,items:[{t:'باقة الترم الاول',img:'img/pkg-term.jpg'}]},
+ {k:'month',t:'باكيدج الشهر',open:false,items:[{t:'باقة الشهر الاول',img:'img/pkg-m1.jpg'},{t:'باقه الشهر التاني',img:'img/pkg-m2.jpg'},{t:'باقه الشهر التالت',img:'img/pkg-m3.jpg'},{t:'باقه الشهر الرابع',img:'img/pkg-m4.jpg'}]},
+ {k:'lect',t:'المحاضرات الفردية',open:true,items:LECT}];
+var NOTES=[
+ {ic:'bell',t:'⚠️ تسجيل غياب',b:'تم تسجيل غياب الطالب Ahmed Samir Ali عن lecture 7 مع المدرس بتاريخ 02/03/2026.\n\nنرجو الحرص على الانتظام في الحضور ومتابعة محتوى الحصص باستمرار.',d:'3/2/26, 5:10 PM',un:true},
+ {ic:'bell',t:'✅ تسجيل حضور',b:'تم تسجيل حضور الطالب Ahmed Samir Ali في كورس Lecture 6 مع المدرس بتاريخ 23/02/2026.\n\nدرجة كويز الحصة: 82 من 100.\n\nمع تمنياتنا بدوام التوفيق والتقدم.',d:'2/23/26, 4:30 PM'},
+ {ic:'cup',t:'🎉 نتيجة كويزك: Quiz 4 (2nd Sec)',b:'أحسنت! حصلت على 14.0 - الحصة التالية اتفتحت!',d:'2/23/26, 11:45 PM'},
+ {ic:'cup',t:'🎉 نتيجة كويزك: Quiz 3 (2nd Sec)',b:'أحسنت! حصلت على 15.0 - الحصة التالية اتفتحت!',d:'2/16/26, 6:20 PM'},
+ {ic:'mega',t:'تم قبول طلب الدفع',b:'تم قبول طلب اشتراكك في كورس "Lecture 5" - يمكنك الآن الدخول!',d:'2/9/26, 2:40 PM'},
+ {ic:'mega',t:'تم قبول طلب الدفع',b:'تم قبول طلب اشتراكك في كورس "Lecture 4" - يمكنك الآن الدخول!',d:'2/2/26, 4:55 PM'}];
+var IC={bell:'<path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/>',cup:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',mega:'<path d="M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6M18 7a7 7 0 0 1 0 10"/>'};
+var GO='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>',BM='<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',CH='<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>';
 function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('show')},2200)}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function render(){
- document.getElementById('chips').innerHTML=CH.map(function(c){return '<button class="chip'+(c[0]==cur?' on':'')+'" data-k="'+c[0]+'">'+c[1]+'</button>'}).join('');
- var list=L.filter(function(x){return cur=='all'||x.tag==cur});
- document.getElementById('grid').innerHTML=list.length?list.map(function(x){
-  return '<div class="card"><div class="th">'+(IMAGES[x.n]?'<img src="'+IMAGES[x.n]+'" alt="" style="width:100%;height:100%;object-fit:cover;display:block">':thumb(x.n,x.n-1))+'<span class="pill">مشترك ✓</span><span class="mono">HM</span></div><div class="ct"><h3>'+x.t+'</h3><button class="go" data-n="'+x.n+'">'+GO+'<span>الدخول للكورس</span></button></div></div>'}).join(''):'<div class="empty">لا توجد محاضرات</div>';
+ document.getElementById('secs').innerHTML=SECS.map(function(s,si){
+  return '<section class="sec'+(s.open?' open':'')+'"><div class="sh"><h2>'+BM+s.t+'</h2><button class="tg" data-s="'+si+'"><span>'+(s.open?'إخفاء':'عرض الكورسات')+'</span>'+CH+'</button></div><div class="body"><div class="grid">'+
+  s.items.map(function(x){return '<div class="card"><div class="th"><img src="'+im(x.img)+'" alt="" loading="lazy"><span class="pill">✓ مشترك</span></div><div class="ct"><h3>'+x.t+'</h3><button class="go" data-t="'+x.t+'">'+GO+'<span>الدخول للكورس</span></button></div></div>'}).join('')+'</div></div></section>'}).join('');
+ document.getElementById('nlist').innerHTML=NOTES.map(function(n){return '<div class="ni'+(n.un?' un':'')+'"><div class="ic"><svg viewBox="0 0 24 24">'+IC[n.ic]+'</svg></div><div class="tx"><h4>'+n.t+'</h4><p>'+esc(n.b)+'</p><time>'+n.d+'</time></div></div>'}).join('');
+ var u=NOTES.filter(function(n){return n.un}).length;
+ document.getElementById('bcount').style.display=u?'grid':'none';document.getElementById('bcount').textContent=u;document.getElementById('pcount').textContent=u;
 }
 document.addEventListener('click',function(e){
- var c=e.target.closest('.chip');if(c){cur=c.dataset.k;render();return}
- var g=e.target.closest('.go');if(g){toast('نسخة تجريبية: فتح Lecture '+g.dataset.n)}
+ var t=e.target.closest('.tg');if(t){var s=SECS[t.dataset.s];s.open=!s.open;render();return}
+ var g=e.target.closest('.go');if(g){toast('نسخة تجريبية: فتح '+g.dataset.t);return}
+ if(e.target.closest('#bell')){document.getElementById('panel').classList.toggle('open');return}
+ if(e.target.closest('#readall')){NOTES.forEach(function(n){n.un=false});render();return}
+ if(!e.target.closest('#panel'))document.getElementById('panel').classList.remove('open');
 });
 var ICON={moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'};
 function setTheme(t){document.documentElement.dataset.theme=t;document.getElementById('ticon').innerHTML=t=='dark'?ICON.sun:ICON.moon;try{localStorage.setItem('courses-theme',t)}catch(e){}}
 var saved=null;try{saved=localStorage.getItem('courses-theme')}catch(e){}
 setTheme(saved||'dark');
 document.getElementById('theme').onclick=function(){setTheme(document.documentElement.dataset.theme=='dark'?'light':'dark')};
-document.getElementById('bell').onclick=function(){toast('لا توجد إشعارات جديدة')};
 document.getElementById('exit').onclick=function(){toast('تم تسجيل الخروج (نسخة تجريبية)')};
+document.getElementById('back').onclick=function(){toast('رجوع (نسخة تجريبية)')};
 document.getElementById('wa').onclick=function(){toast('تواصل عبر واتساب (نسخة تجريبية)')};
+document.querySelector(".logo").src=im("img/logo.png");document.querySelector(".av").src=im("img/avatar.jpg");
 render();
 </script>
 </body>
